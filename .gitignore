@@ -1,0 +1,14 @@
+# Environments
+venv/
+env/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables
+.env
+
+# YOLO Model Weights (CRITICAL)
+models/*.pt
